@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=L Pin=IN-1
+Removed Pin From Net: NetName=N Pin=IN-2
+Removed Member From Class: ClassName=Sheet1 Member=IN
+Added Component: Designator=KF1(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=N Pin=KF1-1
+Added Pin To Net: NetName=L Pin=KF1-2
+Added Member To Class: ClassName=Sheet1 Member=Component KF1 IN
+Added Room: Name=Sheet1

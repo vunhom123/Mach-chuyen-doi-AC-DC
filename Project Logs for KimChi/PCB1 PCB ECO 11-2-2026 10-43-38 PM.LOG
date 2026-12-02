@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=N Pin=KF1-1
+Removed Pin From Net: NetName=L Pin=KF1-2
+Added Pin To Net: NetName=L Pin=KF1-1
+Added Pin To Net: NetName=N Pin=KF1-2
+Added Member To Class: ClassName=Sheet1 Member=Component T1 Trànformerf12
+Added Room: Name=Sheet1
